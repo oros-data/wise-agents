@@ -1,0 +1,18 @@
+YOUTUBE VIDEO TRANSCRIPTION PROMPT
+===================================
+
+Instructions:
+1. Download the SUBTITLES ONLY using yt-dlp (the full video is NOT downloaded). Prefer the English original track, falling back to auto-generated English. Always include --trim-filenames 60 to avoid Windows MAX_PATH errors:
+
+   yt-dlp --write-auto-sub --sub-lang en-orig --skip-download --sub-format srt \
+     --trim-filenames 60 \
+     -o "[Origin folder]/[video folder]/%(title)s.%(ext)s" \
+     "URL"
+
+   If en-orig is not available, retry with --sub-lang en.
+2. Extract the subtitle file and create a clean transcription by removing timestamps and subtitle numbers
+3. Save the transcription to a file named "video_transcription_[name of video].txt" with a header containing the video title and URL
+4. Create a new folder with the same name of the ".txt" file you created and move all files (the subtitle .srt and the transcription) into this new folder. ALWAYS create the new folder inside the folder specified below (if it does not exist, create two folders - the origin and the video folder).
+5. Provide me with the file location and a brief summary of the video content
+
+Origin folder: Prime Gen
